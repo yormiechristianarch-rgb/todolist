@@ -1,18 +1,19 @@
 import { NavLink, useNavigate } from 'react-router-dom';
 import {
   LayoutDashboard, CheckSquare, Clock, CheckCircle2,
-  User, Settings, LogOut, CheckCheck, X, Menu
+  User, Settings, LogOut, CheckCheck, X, Menu, Calendar
 } from 'lucide-react';
 import { useAuth } from '../../context/AuthContext';
 import { useToast } from '../common/Toast';
 
 const navItems = [
-  { to: '/dashboard', icon: LayoutDashboard, label: 'Dashboard' },
-  { to: '/tasks',     icon: CheckSquare,     label: 'My Tasks' },
-  { to: '/tasks?status=pending',   icon: Clock,         label: 'Pending' },
-  { to: '/tasks?status=completed', icon: CheckCircle2,  label: 'Completed' },
-  { to: '/profile',   icon: User,            label: 'Profile' },
-  { to: '/settings',  icon: Settings,        label: 'Settings' },
+  { to: '/dashboard',              icon: LayoutDashboard, label: 'Dashboard' },
+  { to: '/tasks',                  icon: CheckSquare,     label: 'My Tasks' },
+  { to: '/tasks?status=pending',   icon: Clock,           label: 'Pending' },
+  { to: '/tasks?status=completed', icon: CheckCircle2,    label: 'Completed' },
+  { to: '/calendar',               icon: Calendar,        label: 'Calendar' },
+  { to: '/profile',                icon: User,            label: 'Profile' },
+  { to: '/settings',               icon: Settings,        label: 'Settings' },
 ];
 
 const Sidebar = ({ isOpen, onClose }) => {
